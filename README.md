@@ -22,8 +22,7 @@ The platform supports two learning models: **skill exchange**, where students te
 10. [Running the Project](#10-running-the-project)
 11. [Current Phase and Limitations](#11-current-phase-and-limitations)
 12. [Future Development](#12-future-development)
-13. [Team and Collaboration](#13-team-and-collaboration)
-14. [Version History](#14-version-history)
+13. [Version History](#13-version-history)
 
 ---
 
