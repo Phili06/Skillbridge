@@ -1,0 +1,143 @@
+/* Explore page */
+.page-main {
+    min-height: 70vh;
+}
+
+.page-banner {
+    padding: 65px 0 75px;
+}
+
+.explore-banner {
+    background: #f1eddf;
+    text-align: center;
+}
+
+.page-banner h1 {
+    color: #164B38;
+    font-size: 43px;
+    line-height: 1.25;
+    margin-bottom: 13px;
+}
+
+.page-banner p {
+    color: #788078;
+    font-size: 13px;
+    margin: 0 auto;
+    max-width: 520px;
+}
+
+.search-box {
+    align-items: center;
+    background: #fff;
+    border: 1px solid #e8e5dc;
+    border-radius: 9px;
+    box-shadow: 0 9px 25px rgba(45, 55, 42, .06);
+    display: flex;
+    gap: 12px;
+    margin: 28px auto 0;
+    max-width: 650px;
+    padding: 7px 8px 7px 17px;
+}
+
+.search-box > span {
+    color: #6B9B78;
+    font-size: 24px;
+}
+
+.search-box input {
+    border: 0;
+    box-shadow: none;
+    font-size: 12px;
+    padding: 10px 0;
+}
+
+.search-box input:focus {
+    box-shadow: none;
+}
+
+.explore-content {
+    padding-bottom: 85px;
+    padding-top: 65px;
+}
+
+.explore-toolbar {
+    align-items: end;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.explore-toolbar h2 {
+    margin: 0;
+}
+
+.result-count {
+    color: #929a92;
+    font-size: 11px;
+}
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 28px;
+}
+
+.category-button {
+    background: #fff;
+    border: 1px solid #e3e7e0;
+    border-radius: 20px;
+    color: #68746b;
+    cursor: pointer;
+    font-size: 11px;
+    padding: 9px 16px;
+}
+
+.category-button:hover, .category-button.selected {
+    background: #164B38;
+    border-color: #164B38;
+    color: #fff;
+}
+
+.explore-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.explore-card {
+    background: #fff;
+    border: 1px solid #eeeae1;
+    border-radius: 10px;
+    flex: 1 1 calc(33.333% - 22px);
+    max-width: calc(33.333% - 15px);
+    overflow: hidden;
+}
+
+.explore-card > img {
+    height: 175px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.explore-card-content {
+    padding: 18px;
+}
+
+.explore-card h3 {
+    margin-top: 10px;
+}
+
+.card-description {
+    color: #7f887f;
+    font-size: 11px;
+    min-height: 36px;
+}
+
+.explore-card .skill-line {
+    padding: 8px 0;
+}
+
+.explore-card .full-button {
+    margin-top: 15px;
+}
