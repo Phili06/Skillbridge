@@ -1,0 +1,375 @@
+/* Homepage */
+.hero-section {
+    background: #f1eddf;
+    overflow: hidden;
+    padding: 75px 0 70px;
+    position: relative;
+}
+
+.hero-content {
+    align-items: center;
+    display: flex;
+    gap: 7%;
+    justify-content: space-between;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-copy {
+    max-width: 530px;
+    padding: 20px 0;
+}
+
+.eyebrow-dot, .status-dot {
+    background: #E5A323;
+    border-radius: 50%;
+    display: inline-block;
+    height: 7px;
+    margin-right: 7px;
+    width: 7px;
+}
+
+.hero-copy h1 {
+    color: #164B38;
+    font-size: clamp(38px, 5vw, 57px);
+    letter-spacing: -2px;
+    line-height: 1.17;
+    margin-bottom: 22px;
+}
+
+.hero-copy h1 span {
+    color: #6B9B78;
+}
+
+.hero-description {
+    color: #69756b;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 480px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.hero-note {
+    align-items: center;
+    color: #788078;
+    display: flex;
+    font-size: 11px;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.mini-avatars {
+    display: flex;
+    padding-left: 5px;
+}
+
+.mini-avatars img {
+    border: 2px solid #f1eddf;
+    border-radius: 50%;
+    height: 31px;
+    margin-left: -5px;
+    object-fit: cover;
+    width: 31px;
+}
+
+.hero-visual {
+    height: 420px;
+    max-width: 465px;
+    position: relative;
+    width: 45%;
+}
+
+.hero-image {
+    border-radius: 48% 48% 12px 12px;
+    height: 390px;
+    overflow: hidden;
+    position: absolute;
+    right: 22px;
+    top: 10px;
+    width: 83%;
+}
+
+.hero-image img {
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.floating-card {
+    background: #fff;
+    border-radius: 9px;
+    box-shadow: 0 12px 35px rgba(36, 55, 39, .12);
+    padding: 14px 17px;
+    position: absolute;
+    width: 190px;
+}
+
+.skill-card-one {
+    left: -4px;
+    top: 88px;
+}
+
+.skill-card-two {
+    bottom: 58px;
+    right: -3px;
+}
+
+.floating-card strong {
+    color: #263b2d;
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.small-label {
+    color: #9a9f96;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.skill-icon {
+    background: #fbf0d8;
+    border-radius: 7px;
+    color: #bd861d;
+    float: right;
+    font-size: 17px;
+    height: 30px;
+    line-height: 30px;
+    margin-top: -25px;
+    text-align: center;
+    width: 30px;
+}
+
+.green-icon {
+    background: #e8f1e8;
+    color: #326448;
+}
+
+.hero-stamp {
+    align-items: center;
+    background: #E5A323;
+    border: 5px solid #f1eddf;
+    border-radius: 50%;
+    bottom: 0;
+    color: #173f31;
+    display: flex;
+    flex-direction: column;
+    font-size: 8px;
+    font-weight: 800;
+    height: 75px;
+    justify-content: center;
+    left: 30px;
+    letter-spacing: 1px;
+    position: absolute;
+    width: 75px;
+}
+
+.hero-stamp b {
+    font-size: 17px;
+    line-height: 1.2;
+}
+
+.hero-bottom-shape {
+    background: #e8e3d3;
+    border-radius: 50%;
+    bottom: -110px;
+    height: 150px;
+    left: -5%;
+    position: absolute;
+    width: 110%;
+}
+
+.intro-strip {
+    background: #164B38;
+    color: #fff;
+    padding: 19px 0;
+}
+
+.intro-strip-inner {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.intro-strip p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.intro-strip a {
+    color: #f5d58e;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.intro-strip a span {
+    margin-left: 8px;
+}
+
+.steps-row {
+    display: flex;
+    gap: 22px;
+}
+
+.step-card {
+    background: #fff;
+    border: 1px solid #eeeae1;
+    border-radius: 10px;
+    flex: 1;
+    min-height: 225px;
+    padding: 26px;
+    position: relative;
+}
+
+.step-number {
+    color: #d8dfd7;
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    position: absolute;
+    right: 22px;
+    top: 17px;
+}
+
+.step-icon {
+    align-items: center;
+    background: #eaf2e9;
+    border-radius: 9px;
+    color: #326448;
+    display: flex;
+    font-size: 25px;
+    height: 48px;
+    justify-content: center;
+    margin-bottom: 22px;
+    width: 48px;
+}
+
+.step-card h3 {
+    color: #244331;
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.step-card p {
+    color: #818980;
+    font-size: 12px;
+    line-height: 1.8;
+    max-width: 260px;
+}
+
+.featured-section {
+    background: #f1eddf;
+}
+
+.heading-with-link {
+    align-items: end;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.heading-with-link h2 {
+    margin-bottom: 8px;
+}
+
+.heading-with-link .text-link {
+    margin-bottom: 9px;
+}
+
+.student-grid {
+    display: flex;
+    gap: 22px;
+}
+
+.student-card {
+    background: #fff;
+    border: 1px solid #eeeae1;
+    border-radius: 10px;
+    flex: 1;
+    overflow: hidden;
+}
+
+.student-photo {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.student-card-body {
+    padding: 18px;
+}
+
+.student-topline {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.student-location {
+    color: #9aa198;
+    font-size: 10px;
+}
+
+.student-card h3, .explore-card h3 {
+    color: #233b2d;
+    font-size: 17px;
+    margin: 12px 0 1px;
+}
+
+.student-course {
+    color: #90978f;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.student-card .skill-line {
+    padding: 7px 0;
+}
+
+.join-section {
+    background: #f8f4e9;
+    padding: 0 0 85px;
+}
+
+.join-box {
+    align-items: center;
+    background: #164B38;
+    border-radius: 13px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 48px 55px;
+    position: relative;
+}
+
+.join-box h2 {
+    font-size: 30px;
+    line-height: 1.35;
+    margin-bottom: 10px;
+}
+
+.join-box p {
+    color: #c7d4ca;
+    font-size: 12px;
+}
+
+.light-eyebrow {
+    color: #e9c46d;
+}
+
+.join-decoration {
+    color: rgba(255,255,255,.07);
+    font-size: 190px;
+    position: absolute;
+    right: 220px;
+    top: -65px;
+}

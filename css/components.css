@@ -1,0 +1,140 @@
+/* Shared buttons, cards, labels and form elements */
+.button {
+    align-items: center;
+    background: #164B38;
+    border: 1px solid #164B38;
+    border-radius: 7px;
+    color: #fff;
+    cursor: pointer;
+    display: inline-flex;
+    font-size: 13px;
+    font-weight: 700;
+    gap: 12px;
+    justify-content: center;
+    padding: 13px 20px;
+    transition: background .2s, transform .2s;
+}
+
+.button:hover {
+    background: #0f392b;
+    transform: translateY(-2px);
+}
+
+.button-small {
+    font-size: 12px;
+    padding: 10px 16px;
+}
+
+.button-outline {
+    background: transparent;
+    border-color: #d7ded6;
+    color: #164B38;
+}
+
+.button-outline:hover {
+    background: #edf3ed;
+    color: #164B38;
+}
+
+.button-light {
+    background: #fff;
+    border-color: #fff;
+    color: #164B38;
+}
+
+.button-light:hover {
+    background: #f1f4ee;
+    color: #164B38;
+}
+
+.full-button {
+    width: 100%;
+}
+
+.tag {
+    background: #e8f1e8;
+    border-radius: 20px;
+    color: #326448;
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 5px 10px;
+}
+
+.tag-blue {
+    background: #e8eff7;
+    color: #42658b;
+}
+
+.tag-gold {
+    background: #fbf1dc;
+    color: #9a6b13;
+}
+
+.skill-line {
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 0;
+}
+
+.skill-line span, .skill-heading {
+    color: #8a938b;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.skill-line b {
+    color: #34483a;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: right;
+}
+
+.card-link, .text-link {
+    color: #164B38;
+    display: inline-flex;
+    font-size: 12px;
+    font-weight: 700;
+    gap: 9px;
+    margin-top: 14px;
+}
+
+.card-link:hover, .text-link:hover {
+    color: #6B9B78;
+}
+
+input, textarea {
+    background: #fff;
+    border: 1px solid #e0e5df;
+    border-radius: 6px;
+    color: #202820;
+    outline: none;
+    padding: 12px 13px;
+    width: 100%;
+}
+
+input:focus, textarea:focus {
+    border-color: #6B9B78;
+    box-shadow: 0 0 0 3px rgba(107, 155, 120, .13);
+}
+
+textarea {
+    resize: vertical;
+}
+
+label {
+    color: #36443a;
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+label span {
+    color: #929a92;
+    font-weight: 400;
+}

@@ -1,0 +1,276 @@
+/* Responsive layouts */
+@media (max-width: 900px) {
+    .main-nav {
+        gap: 14px;
+    }
+
+    .hero-content {
+        gap: 3%;
+    }
+
+    .hero-copy h1 {
+        font-size: 43px;
+    }
+
+    .hero-visual {
+        height: 360px;
+    }
+
+    .hero-image {
+        height: 330px;
+    }
+
+    .explore-card {
+        flex-basis: calc(50% - 15px);
+        max-width: calc(50% - 11px);
+    }
+
+    .profile-header {
+        align-items: flex-start;
+    }
+
+    .profile-side-note {
+        display: none;
+    }
+
+    .auth-art, .auth-form-side, .register-intro, .register-form-side {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+@media (max-width: 680px) {
+    .nav-wrap {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-bottom: 13px;
+        padding-top: 13px;
+    }
+
+    .main-nav {
+        flex-basis: 100%;
+        justify-content: center;
+        order: 3;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .nav-actions {
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .hero-section {
+        padding: 48px 0 55px;
+    }
+
+    .hero-content, .steps-row, .student-grid, .heading-with-link, .intro-strip-inner {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-copy {
+        padding: 0;
+    }
+
+    .hero-copy h1 {
+        font-size: 39px;
+    }
+
+    .hero-visual {
+        height: 340px;
+        margin: 20px auto 0;
+        max-width: 420px;
+        width: 100%;
+    }
+
+    .hero-image {
+        height: 315px;
+        right: 8%;
+        width: 78%;
+    }
+
+    .skill-card-one {
+        left: 0;
+    }
+
+    .skill-card-two {
+        right: 0;
+    }
+
+    .hero-stamp {
+        left: 10px;
+    }
+
+    .intro-strip-inner {
+        gap: 8px;
+    }
+
+    .intro-strip a {
+        align-self: flex-start;
+    }
+
+    .steps-row, .student-grid {
+        display: flex;
+    }
+
+    .step-card {
+        min-height: 0;
+    }
+
+    .heading-with-link {
+        gap: 12px;
+    }
+
+    .student-card {
+        width: 100%;
+    }
+
+    .join-box {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 22px;
+        padding: 32px 25px;
+    }
+
+    .join-box h2 {
+        font-size: 24px;
+    }
+
+    .join-decoration {
+        right: -5px;
+    }
+
+    .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .copyright {
+        white-space: normal;
+    }
+
+    .page-banner {
+        padding: 48px 0;
+    }
+
+    .page-banner h1 {
+        font-size: 34px;
+    }
+
+    .search-box {
+        gap: 7px;
+    }
+
+    .search-box .button {
+        padding: 10px 12px;
+    }
+
+    .explore-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .explore-grid {
+        display: block;
+    }
+
+    .explore-card {
+        margin-bottom: 18px;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .profile-header, .profile-layout, .profile-skill-columns, .dashboard-welcome, .summary-grid, .dashboard-columns, .my-skills-grid {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .profile-header {
+        text-align: center;
+    }
+
+    .profile-photo {
+        margin: 0 auto;
+    }
+
+    .profile-meta {
+        justify-content: center;
+    }
+
+    .profile-skill-columns {
+        display: flex;
+    }
+
+    .request-panel {
+        min-width: 0;
+    }
+
+    .dashboard-welcome {
+        gap: 15px;
+    }
+
+    .dashboard-welcome .button {
+        align-self: flex-start;
+    }
+
+    .summary-grid {
+        display: flex;
+    }
+
+    .request-item {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .request-actions {
+        flex-direction: row;
+        margin-left: 56px;
+    }
+
+    .auth-layout, .register-layout {
+        flex-direction: column;
+    }
+
+    .auth-art {
+        justify-content: center;
+        padding: 45px 7%;
+    }
+
+    .auth-art h1, .register-intro h1 {
+        font-size: 31px;
+    }
+
+    .auth-art-image {
+        height: 170px;
+    }
+
+    .auth-form-side, .register-form-side {
+        justify-content: center;
+        padding: 45px 7%;
+    }
+
+    .register-intro {
+        padding: 55px 7%;
+    }
+
+    .register-quote {
+        margin-top: 25px;
+    }
+
+.register-form .form-two-columns {
+        flex-direction: column;
+        gap: 0;
+    }
+}
