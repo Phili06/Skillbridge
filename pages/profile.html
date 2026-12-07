@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile | SkillBridge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/profile.css"><link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap"><a class="logo" href="../index.html"><span class="logo-mark">S</span> SkillBridge</a><nav class="main-nav"><a href="../index.html">Home</a><a href="explore.html">Explore</a><a href="../index.html#how-it-works">How it works</a><a href="dashboard.html">Dashboard</a></nav><div class="nav-actions"><a class="login-link" href="login.html">Log in</a><a class="button button-small" href="register.html">Join free</a></div></div></header>
+<main class="container profile-page">
+    <a class="back-link" href="explore.html">← Back to explore</a>
+    <section class="profile-header">
+        <img class="profile-photo" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&h=500&fit=crop&crop=faces" alt="Hana Bekele">
+        <div class="profile-heading"><span class="tag">Design</span><h1>Hana Bekele</h1><p class="profile-subtitle">Architecture student · 2nd year</p><p class="profile-intro">I enjoy creative problem-solving and making ideas easier to understand through design. I would love to meet people who are curious and ready to learn together.</p><div class="profile-meta"><span>⌖ Addis Ababa</span><span>◷ Available on weekends</span></div></div>
+        <div class="profile-side-note"><span class="status-dot"></span> Open to learning</div>
+    </section>
+
+    <div class="profile-layout">
+        <div class="profile-main-column">
+            <section class="content-panel"><span class="eyebrow">A little about me</span><h2>About Hana</h2><p>I'm an architecture student who likes visual thinking, illustration, and exploring how design can solve everyday problems. I have been practicing graphic design through class projects and personal work. I prefer relaxed sessions where we can practice and ask questions.</p></section>
+            <section class="content-panel"><span class="eyebrow">Skills and interests</span><h2>What I bring and what I want to learn</h2><div class="profile-skill-columns"><div class="profile-skill-box teach-box"><span class="skill-heading">I CAN TEACH</span><h3>Graphic Design</h3><p>Beginner-friendly design principles, layout, and Canva basics.</p><span class="skill-pill">Canva</span><span class="skill-pill">Design basics</span></div><div class="profile-skill-box learn-box"><span class="skill-heading">I WANT TO LEARN</span><h3>Python</h3><p>I'm interested in learning programming from the beginning.</p><span class="skill-pill">Programming</span><span class="skill-pill">Problem solving</span></div></div></section>
+            <section class="content-panel"><span class="eyebrow">When can we connect?</span><h2>Availability</h2><div class="availability-row"><span>Weekdays</span><b>After 4:00 PM</b></div><div class="availability-row"><span>Weekends</span><b>Morning and afternoon</b></div></section>
+        </div>
+        <aside class="request-panel">
+            <span class="eyebrow">Start a conversation</span><h2>Learn with Hana</h2><p>Tell Hana what you would like to learn. You can offer a skill in return, or simply ask for peer learning.</p>
+            <form class="request-form" action="#" method="get">
+                <label for="wanted-skill">What would you like to learn?</label><input id="wanted-skill" name="wanted-skill" type="text" placeholder="e.g. Python" required>
+                <label for="offered-skill">What can you offer in return? <span>(optional)</span></label><input id="offered-skill" name="offered-skill" type="text" placeholder="e.g. English conversation">
+                <label for="message">Introduce yourself</label><textarea id="message" name="message" rows="5" placeholder="Hi Hana, I'd like to learn..." required></textarea>
+                <button class="button full-button" type="submit">Send learning request →</button>
+            </form>
+            <p class="form-note">This is a demonstration form. Requests are not sent in Phase 1.</p>
+        </aside>
+    </div>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><a class="logo footer-logo" href="../index.html"><span class="logo-mark">S</span> SkillBridge</a><p>Share what you know. Discover what you don't.</p><span class="copyright">© 2026 SkillBridge. A student project.</span></div></footer>
+</body>
+</html>
