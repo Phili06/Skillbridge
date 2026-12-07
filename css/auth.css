@@ -1,0 +1,208 @@
+/* Login and registration pages */
+.auth-page {
+    background: #f8f4e9;
+}
+
+.auth-layout {
+    display: flex;
+    min-height: 690px;
+}
+
+.auth-art {
+    align-items: center;
+    background: #164B38;
+    color: #fff;
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    padding: 55px 6%;
+}
+
+.auth-art-content {
+    max-width: 480px;
+    width: 100%;
+}
+
+.auth-art h1, .register-intro h1 {
+    font-size: 39px;
+    line-height: 1.25;
+    margin-bottom: 15px;
+}
+
+.auth-art h1 span {
+    color: #a9c7a9;
+}
+
+.auth-art-content > p, .register-intro > p {
+    color: #c7d4ca;
+    font-size: 12px;
+    max-width: 390px;
+}
+
+.auth-art-image {
+    border-radius: 10px;
+    height: 225px;
+    margin-top: 30px;
+    overflow: hidden;
+}
+
+.auth-art-image img {
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.auth-form-side {
+    align-items: center;
+    display: flex;
+    flex: 1;
+    justify-content: flex-start;
+    padding: 50px 7%;
+}
+
+.auth-form-box {
+    max-width: 390px;
+    width: 100%;
+}
+
+.auth-form-box h2, .register-form-box h2 {
+    color: #164B38;
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.auth-subtitle {
+    color: #8a938b;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.auth-form > label, .register-form label {
+    margin-top: 15px;
+}
+
+.auth-form input, .auth-form textarea {
+    font-size: 11px;
+}
+
+.form-options {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    margin: 14px 0 20px;
+}
+
+.form-options .check-label {
+    align-items: center;
+    color: #7f887f;
+    display: flex;
+    font-size: 10px;
+    font-weight: 500;
+    gap: 6px;
+    margin: 0;
+}
+
+.check-label input {
+    accent-color: #164B38;
+    width: auto;
+}
+
+.form-options a, .auth-switch a {
+    color: #326448;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.auth-switch {
+    color: #899289;
+    font-size: 10px;
+    margin-top: 22px;
+    text-align: center;
+}
+
+.register-layout {
+    display: flex;
+    min-height: 850px;
+}
+
+.register-intro {
+    background: #164B38;
+    color: #fff;
+    flex: .85;
+    overflow: hidden;
+    padding: 100px 6%;
+    position: relative;
+}
+
+.register-intro h1 {
+    max-width: 430px;
+}
+
+.register-quote {
+    border-left: 3px solid #E5A323;
+    margin-top: 55px;
+    max-width: 340px;
+    padding-left: 18px;
+    position: relative;
+    z-index: 1;
+}
+
+.register-quote span {
+    color: #E5A323;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    line-height: 1;
+}
+
+.register-quote p {
+    color: #e1e9e1;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+}
+
+.register-decoration {
+    bottom: -100px;
+    color: rgba(255,255,255,.06);
+    font-size: 280px;
+    position: absolute;
+    right: -20px;
+}
+
+.register-form-side {
+    align-items: center;
+    display: flex;
+    flex: 1.15;
+    justify-content: flex-start;
+    padding: 45px 6%;
+}
+
+.register-form-box {
+    max-width: 560px;
+    width: 100%;
+}
+
+.register-form-box h2 {
+    font-size: 25px;
+}
+
+.register-form .form-two-columns {
+    display: flex;
+    gap: 13px;
+}
+
+.form-two-columns > div {
+    flex: 1;
+}
+
+.register-form input, .register-form textarea {
+    font-size: 10px;
+    padding: 10px;
+}
+
+.register-form label {
+    font-size: 10px;
+}
+
+.register-form .button {
+    margin-top: 20px;
+}
