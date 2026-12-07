@@ -1,4 +1,4 @@
-# SkillBridge — ጥምረት
+# SkillBridge — Bridge of Knowledge 
 
 > **You know something. Someone wants to learn it.**
 
@@ -150,6 +150,7 @@ The project is being developed in phases. The pages below describe the intended 
 
 The current Phase 1 folder structure is:
 
+```text
 SkillBridge/
 │
 ├── index.html
