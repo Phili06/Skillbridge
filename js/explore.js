@@ -52,8 +52,8 @@ document.addEventListener("DOMContentLoaded", function () {
     function getStudentCategories(student) {
 
         const skills = [
-            ...(student.skillsToTeach  []),
-            ...(student.skillsToLearn  [])
+            ...(student.skillsToTeach || []),
+            ...(student.skillsToLearn || [])
         ];
 
         return skills.map(getSkillCategory);
@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const categories = getStudentCategories(student);
         const category = categories.find(function (item) {
             return item !== "other";
-        })  "other";
+        }) || "other";
 
         const tag = document.createElement("span");
         tag.className = "tag";
@@ -95,12 +95,12 @@ document.addEventListener("DOMContentLoaded", function () {
         const course = document.createElement("p");
         course.className = "student-course";
         course.textContent =
-            (student.department  "Student") + " · " +
-            (student.university  "University not specified");
+            (student.department || "Student") + " · " +
+            (student.university || "University not specified");
 
         const description = document.createElement("p");
         description.className = "card-description";
-        description.textContent = student.bio  "This student is ready to share and learn new skills.";
+        description.textContent = student.bio || "This student is ready to share and learn new skills.";
 
         // TEACHING SKILLS
         const teachLine = document.createElement("div");
@@ -111,7 +111,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         const teachValue = document.createElement("b");
         teachValue.textContent =
-            (student.skillsToTeach  []).join(", ")  "Not added yet";
+            (student.skillsToTeach || []).join(", ") || "Not added yet";
 
         teachLine.append(teachLabel, teachValue);
       // LEARNING SKILLS
@@ -122,7 +122,7 @@ const learnLabel = document.createElement("span");
 
         const learnValue = document.createElement("b");
         learnValue.textContent =
-            (student.skillsToLearn  []).join(", ")  "Not added yet";
+            (student.skillsToLearn || []).join(", ") || "Not added yet";
 
         learnLine.append(learnLabel, learnValue);
 
@@ -177,8 +177,8 @@ const learnLabel = document.createElement("span");
         const filteredStudents = students.filter(function (student) {
 
             const allSkills = [
-                ...(student.skillsToTeach  []),
-                ...(student.skillsToLearn  [])
+                ...(student.skillsToTeach || []),
+                ...(student.skillsToLearn || [])
             ];
 
             const searchableText = [
