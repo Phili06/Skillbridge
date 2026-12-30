@@ -11,7 +11,8 @@
 <main class="register-layout">
     <section class="register-intro"><span class="eyebrow light-eyebrow">Make your skills count</span><h1>There is more than one way to learn.</h1><p>Join a student community where everyone has something to teach and something to discover.</p><div class="register-quote"><span>“</span><p>You don't have to know everything. You just have to be willing to share what you know.</p></div><div class="register-decoration">✳️</div></section>
     <section class="register-form-side"><div class="register-form-box"><span class="eyebrow">Create your profile</span><h2>Join SkillBridge</h2><p class="auth-subtitle">Tell us a little about yourself to get started.</p>
-        <form action="#" method="get" class="auth-form register-form">
+   <!--<form action="#" method="get" class="auth-form register-form">-->     
+        <form class="auth-form register-form">
             <div class="form-two-columns"><div><label for="full-name">Full name</label><input id="full-name" name="full-name" type="text" placeholder="Your full name" autocomplete="name" required></div><div><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div></div>
             <label for="university">University</label><input id="university" name="university" type="text" placeholder="Your university" required>
             <label for="department">Department / field of study</label><input id="department" name="department" type="text" placeholder="e.g. Computer Science" required>
@@ -21,9 +22,12 @@
             <button class="button full-button" type="submit">Create my profile →</button>
         </form>
         <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
-        <p class="form-note">This form demonstrates the registration design. Details are not saved in Phase 1.</p>
+       <!-- <p class="form-note">This form demonstrates the registration design. Details are not saved in Phase 1.</p>-->
+        <p class="form-note">Your student information will be saved in this browser for the SkillBridge demonstration.</p>
     </div></section>
 </main>
 <footer class="site-footer"><div class="container footer-inner"><a class="logo footer-logo" href="../index.html"><span class="logo-mark">S</span> SkillBridge</a><p>Share what you know. Discover what you don't.</p><span class="copyright">© 2026 SkillBridge. A student project.</span></div></footer>
+<script src="../js/data.js"></script>
+<script src="../js/auth.js"></script>
 </body>
 </html>
